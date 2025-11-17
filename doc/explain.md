@@ -1,5 +1,7 @@
 推荐资料（一个小时左右可以学完）：[手把手教程-lex与yacc/flex与bison入门（一）（使用windows环境）-CSDN博客](https://blog.csdn.net/weixin_44007632/article/details/108666375)
 
+explain.md还有一个ai整理的版本，如果觉得我说的太乱也许可以看那个
+
 # 运行方法
 
 在linux环境（我用的wsl）下运行OUT可执行文件
