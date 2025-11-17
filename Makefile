@@ -9,4 +9,4 @@ BISON=bison
 jp: .lex .syntax
 	$(CC) -o OUT y.tab.c lex.yy.c
 clean:
-	@rm -f syntax.tab.c syntax.tab.h lex.yy.c *.out
+	@rm -f y.tab.c y.tab.h lex.yy.c OUT
