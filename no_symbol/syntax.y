@@ -96,19 +96,18 @@ int main(int argc, char **argv)
   if (argc>1)
   {
     FILE *file;
-	file=fopen(argv[1],"r");
-	if(file)
-	  yyin=file;
+    file=fopen(argv[1],"r");
+    if(file) yyin=file;
   }
   if (argc>2)
   {
-	FILE *file;
-	file=fopen(argv[2],"w");
-	if(file)
-	{
-	  yyout=file;
-	  //freopen(argv[2],"w",stdout);
-	 }
+    FILE *file;
+    file=fopen(argv[2],"w");
+    if(file)
+    {
+      yyout=file;
+      //freopen(argv[2],"w",stdout);
+    }
   }
   
   yyparse();
