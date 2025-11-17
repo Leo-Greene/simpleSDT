@@ -1,0 +1,5 @@
+int a=3;
+float f=1.11;
+string s="hello";
+char c='w';
+repeat(a,f,s,c,4,3.33,"world",'w');
