@@ -42,13 +42,13 @@ extern FILE *yyin, *yyout;
         declaration: DEF_INT ID END 
                    | DEF_FLOAT ID END
                    | DEF_CHAR ID END
-                   | DEF_INT ID EQ INT END {$2=$4;}
-                   | DEF_INT ID EQ CHAR END {$2=$4;}
-                   | DEF_FLOAT ID EQ FLOAT END {$2=$4;}
-                   | DEF_FLOAT ID EQ INT END {$2=$4;}
-                   | DEF_CHAR ID EQ CHAR END {$2=$4;}
-                   | DEF_CHAR ID EQ INT END {$2=$4;}
-                   | DEF_STRING ID EQ STRING END {$2=$4;}
+                   | DEF_INT ID EQ INT END 
+                   | DEF_INT ID EQ CHAR END 
+                   | DEF_FLOAT ID EQ FLOAT END 
+                   | DEF_FLOAT ID EQ INT END 
+                   | DEF_CHAR ID EQ CHAR END 
+                   | DEF_CHAR ID EQ INT END 
+                   | DEF_STRING ID EQ STRING END 
         
         functioncall: ID LB paramlist RB END {generate_call($1);}
 
