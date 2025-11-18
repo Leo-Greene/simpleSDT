@@ -1,0 +1,34 @@
+int x = 100;
+float y = 2.71;
+char z = 'A';
+string w = "test";
+
+void func1(int x) { };
+void func2(int x, float y, char z, string w) { };
+void func3() { };
+void func4(int x, int x, int x) { };
+
+func1(x);
+func2(x, y, z, w);
+func3();
+func4(x, x, x);
+
+func1(x, y);
+func2(y, x, w, z);
+undefined_func(x);
+
+func1(200);
+func2(300, 4.15, 'B', "literal");
+func2(300, 4.15, 'B', 123);
+
+func2(x, y, , z, w);
+
+int uninit;
+func1(uninit);
+
+int a = 1;
+int b = 2;
+int c = 3;
+
+void func5(int a, int b, int c) { };
+func5(a, b, c);

@@ -1,0 +1,16 @@
+int x;
+int y = 10;
+float z = 3.14;
+
+func1(x, y, z);
+
+func2(undefined_var);
+
+func3(x, y, , z);
+
+func4(x y z);
+
+int a = ;
+float b = "string";
+
+func5(y, z);

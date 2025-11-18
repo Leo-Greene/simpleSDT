@@ -1,0 +1,20 @@
+    // 多参数函数声明                      // 正确调用    push 5
+     push 2.500000
+call multi_func1
+    push 'a'
+     push "test"
+     push 10
+call multi_func2
+    push 1.100000
+     push 2.200000
+     push 3.300000
+call multi_func3
+// 类型不匹配的调用（应该报错）    push 5
+     push "string"
+     push 10
+     push "test"
+     push 3.140000
+      push 1
+     push 2
+     push 3
+  

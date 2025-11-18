@@ -1,0 +1,8 @@
+                        push 10
+call func1
+    push 3.140000
+call func2
+    push 'x'
+call func3
+    push "hello"
+call func4

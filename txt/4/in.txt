@@ -1,0 +1,18 @@
+int var1 = 100;
+float var2 = 2.5;
+char var3 = 'A';
+string var4 = "hello";
+
+funcA(var1, var5);  
+
+funcB(var1, var2, , var3);  
+funcC(var1 var2 var3);     
+funcD(var1, var2, var3, ); 
+
+funcE(var1, var2;           
+funcF var1, var2);          
+
+int var6 = 'X';            
+float var7 = "text";      
+
+funcG(var1, var8, var2, , var3, var9);  

@@ -1,0 +1,19 @@
+int x;
+float y;
+char z;
+string w;
+
+// 多参数函数声明
+void multi_func1(int a, float b) { };
+void multi_func2(char c, string d, int e) { };
+void multi_func3(float a, float b, float c) { };
+
+// 正确调用
+multi_func1(5, 2.5);
+multi_func2('a', "test", 10);
+multi_func3(1.1, 2.2, 3.3);
+
+// 类型不匹配的调用（应该报错）
+multi_func1(5, "string"); 
+multi_func2(10, "test", 3.14);  
+multi_func3(1, 2, 3);  

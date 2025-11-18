@@ -1,4 +1,3 @@
   push 3
 push "hello"
-call repeat
 

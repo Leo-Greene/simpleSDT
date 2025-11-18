@@ -1,0 +1,12 @@
+int a;
+float b;
+char c;
+string d;
+void func1(int a) { };
+void func2(float b) { };
+void func3(char c) { };
+void func4(string d) { };
+func1(10);
+func2(3.14);
+func3('x');
+func4("hello");

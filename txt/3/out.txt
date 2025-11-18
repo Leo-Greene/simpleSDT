@@ -1,0 +1,10 @@
+           push x
+     push y
+     push z
+    push 0
+    push x
+     push y
+      push z
+    push x
+            push y
+     push z
